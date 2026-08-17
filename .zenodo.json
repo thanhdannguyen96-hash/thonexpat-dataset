@@ -1,0 +1,39 @@
+{
+  "title": "ThonExpat Cross-Border Corpus 2026",
+  "upload_type": "dataset",
+  "publication_date": "2026-08-17",
+  "description": "<p>ThonExpat Cross-Border Corpus 2026 — a sealed edition of the ThonExpat cross-border stay / earn / tax corpus.</p><p><strong>6 destinations, 82 pages, 1540 dated fact cells</strong> (1450 with a live official URL). Every figure carries the month it was last checked against the issuing authority's own page, and a figure past twice its refresh interval is withheld rather than shown stale.</p><p>This edition is frozen. The live site keeps moving; this file does not. Its sha256 is <code>c39f70a4f9cb4f747e40c3301b841bce9b781ebe33e27d464ab778fb2396b43b</code>, computed over the edition file itself, so anyone citing it can prove the numbers they cited are the numbers that were published.</p><p>Landing page: <a href=\"https://thonexpat.com/method\">https://thonexpat.com/method</a></p>",
+  "creators": [
+    {
+      "name": "Nguyễn Thành Dân",
+      "affiliation": "Thon"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "0.16.19",
+  "language": "eng",
+  "keywords": [
+    "expatriate",
+    "tax residency",
+    "work permit",
+    "double taxation agreement",
+    "visa",
+    "remote work",
+    "digital nomad",
+    "immigration"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isDescribedBy",
+      "identifier": "https://thonexpat.com/method",
+      "resource_type": "other"
+    },
+    {
+      "relation": "isDerivedFrom",
+      "identifier": "https://thonexpat.com/sources",
+      "resource_type": "dataset"
+    }
+  ],
+  "notes": "Sealed edition. SHA256: c39f70a4f9cb4f747e40c3301b841bce9b781ebe33e27d464ab778fb2396b43b. Method: https://thonexpat.com/method"
+}

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "ThonExpat Cross-Border Corpus 2026"
+authors:
+  - name: "Nguyễn Thành Dân"
+version: "0.16.19"
+date-released: 2026-08-17
+license: CC-BY-4.0
+url: "https://thonexpat.com/method"
+repository-artifact: "https://thonexpat.com/sources"
+abstract: "Sealed 2026 edition of the ThonExpat cross-border corpus: 6 destinations, 82 fact pages, 1540 dated fact cells (1450 with a live official URL). Every figure carries the month it was last verified against the issuing authority. SHA256 c39f70a4f9cb4f747e40c3301b841bce9b781ebe33e27d464ab778fb2396b43b."
+keywords:
+  - expatriate
+  - tax residency
+  - work permit
+  - double taxation agreement
+  - visa
+  - remote work

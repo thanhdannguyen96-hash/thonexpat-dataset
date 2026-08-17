@@ -1,0 +1,83 @@
+﻿page_id,slug,title,destination,fact_count,url
+dest_th_tax,/thailand/tax,Thailand tax residency — 180 days and the remittance basis,thailand,27,https://thonexpat.com/thailand/tax
+us_th_tax,/united-states-to-thailand/tax,"US–Thailand tax: a treaty exists, but the saving clause keeps US tax alive",thailand,18,https://thonexpat.com/united-states-to-thailand/tax
+au_th_tax,/australia-to-thailand/tax,"Australia–Thailand tax: DTA ATS 36, remittance relief limit, Super, CGT I1, Age Pension",thailand,20,https://thonexpat.com/australia-to-thailand/tax
+visa,/vietnam/visa,Vietnam visa hub — symbol ≠ TRC ≠ work,vietnam,5,https://thonexpat.com/vietnam/visa
+trc,/vietnam/temporary-residence-card,Vietnam temporary residence card (TRC),vietnam,53,https://thonexpat.com/vietnam/temporary-residence-card
+tax_residency,/vietnam/tax-residency,Vietnam tax residency — 183 days and habitual abode,vietnam,29,https://thonexpat.com/vietnam/tax-residency
+work_permit,/vietnam/work-permit,Vietnam work permit for foreigners,vietnam,76,https://thonexpat.com/vietnam/work-permit
+au_vn_tax,/australia-to-vietnam/tax,"Australia–Vietnam tax: DTA, Super, CGT I1, Age Pension",vietnam,45,https://thonexpat.com/australia-to-vietnam/tax
+schools,/vietnam/schools,Foreign curriculum schools in Vietnam,vietnam,5,https://thonexpat.com/vietnam/schools
+driving_licence,/vietnam/driving-licence,Vietnam driving licence for foreigners,vietnam,5,https://thonexpat.com/vietnam/driving-licence
+banking,/vietnam/banking,Vietnam banking and FX for foreigners,vietnam,6,https://thonexpat.com/vietnam/banking
+health_insurance,/vietnam/health-insurance,Vietnam health insurance (BHYT) for foreigners,vietnam,5,https://thonexpat.com/vietnam/health-insurance
+housing,/vietnam/housing,Buy property in Vietnam as a foreigner,vietnam,9,https://thonexpat.com/vietnam/housing
+uk_vn_tax,/united-kingdom-to-vietnam/tax,"UK–Vietnam tax: TNR, FIG, State Pension abroad",vietnam,38,https://thonexpat.com/united-kingdom-to-vietnam/tax
+ca_vn_tax,/canada-to-vietnam/tax,"Canada–Vietnam tax: Art 18 pensions, OAS/GIS, departure tax",vietnam,34,https://thonexpat.com/canada-to-vietnam/tax
+us_vn_tax,/united-states-to-vietnam/tax,"US–Vietnam tax: no treaty — FEIE, FBAR, Form 8938",vietnam,34,https://thonexpat.com/united-states-to-vietnam/tax
+sg_vn_tax,/singapore-to-vietnam/tax,"Singapore–Vietnam tax: territorial base, IR21, CPF",vietnam,46,https://thonexpat.com/singapore-to-vietnam/tax
+kr_vn_tax,/south-korea-to-vietnam/tax,"Korea–Vietnam tax: Protocol royalties, exit tax, SSA",vietnam,39,https://thonexpat.com/south-korea-to-vietnam/tax
+cn_vn_tax,/china-to-vietnam/tax,China–Vietnam tax: six-year rule and domicile,vietnam,35,https://thonexpat.com/china-to-vietnam/tax
+jp_vn_tax,/japan-to-vietnam/tax,Japan–Vietnam tax: exit tax and nenkin abroad,vietnam,41,https://thonexpat.com/japan-to-vietnam/tax
+medical_licence,/vietnam/earn/medical,Vietnam medical practice licence (clinical),vietnam,14,https://thonexpat.com/vietnam/earn/medical
+pharmacy_licence,/vietnam/earn/pharma,Vietnam pharmacy practice certificate,vietnam,5,https://thonexpat.com/vietnam/earn/pharma
+tourism_guide,/vietnam/earn/tourism,Vietnam tour-guide card,vietnam,2,https://thonexpat.com/vietnam/earn/tourism
+re_broker,/vietnam/earn/real-estate,Vietnam real-estate brokerage certificate,vietnam,6,https://thonexpat.com/vietnam/earn/real-estate
+architecture_practice,/vietnam/earn/architecture,Vietnam architecture practice certificate,vietnam,6,https://thonexpat.com/vietnam/earn/architecture
+vifc,/vietnam/earn/finance,VIFC labour (NĐ 325/2025),vietnam,13,https://thonexpat.com/vietnam/earn/finance
+veterinary_licence,/vietnam/earn/veterinary,Vietnam veterinary practice certificate,vietnam,5,https://thonexpat.com/vietnam/earn/veterinary
+lawyer_licence,/vietnam/earn/legal,Vietnam foreign-lawyer practice licence,vietnam,10,https://thonexpat.com/vietnam/earn/legal
+aviation_licence,/vietnam/earn/aviation,Vietnam aviation personnel licence,vietnam,7,https://thonexpat.com/vietnam/earn/aviation
+visa_agent,/vietnam/visa/agent,"Vietnam visa / TRC — who may file, and what the state actually charges",vietnam,8,https://thonexpat.com/vietnam/visa/agent
+dest_th_stay,/thailand/visa,"Thailand stay — DTV, O-A retirement, LTR Por. 3/2568 thresholds, 90-day report",thailand,27,https://thonexpat.com/thailand/visa
+dest_th_earn,/thailand/earn,"Thailand earn — work permit, DTV remote carve-out, LTR digital work",thailand,26,https://thonexpat.com/thailand/earn
+uk_th_tax,/united-kingdom-to-thailand/tax,"UK–Thailand tax: DTA in force since 1981, remittance hinge, UK-side traps",thailand,15,https://thonexpat.com/united-kingdom-to-thailand/tax
+sg_th_tax,/singapore-to-thailand/tax,"Singapore–Thailand tax: revised DTA in force 2016, remittance hinge",thailand,16,https://thonexpat.com/singapore-to-thailand/tax
+ca_th_tax,/canada-to-thailand/tax,"Canada–Thailand tax: DTA in force 1985, remittance hinge, departure tax",thailand,16,https://thonexpat.com/canada-to-thailand/tax
+jp_th_tax,/japan-to-thailand/tax,"Japan–Thailand tax: DTA signed 1990, remittance hinge, exit tax",thailand,16,https://thonexpat.com/japan-to-thailand/tax
+kr_th_tax,/south-korea-to-thailand/tax,"Korea–Thailand tax: DTA in RD network, remittance hinge, exit tax",thailand,16,https://thonexpat.com/south-korea-to-thailand/tax
+cn_th_tax,/china-to-thailand/tax,"China–Thailand tax: DTA in RD network, remittance hinge, six-year rule",thailand,16,https://thonexpat.com/china-to-thailand/tax
+dest_ph_tax,/philippines/tax,"Philippines tax for aliens — Philippine-source only, 180-day NRA gate",philippines,23,https://thonexpat.com/philippines/tax
+us_ph_tax,/united-states-to-philippines/tax,"US–Philippines tax: treaty since 1983, saving clause keeps US tax alive",philippines,12,https://thonexpat.com/united-states-to-philippines/tax
+dest_ph_stay,/philippines/visa,"Philippines stay — SRRV Classic deposits, indefinite stay, not a tax holiday",philippines,20,https://thonexpat.com/philippines/visa
+dest_ph_earn,/philippines/earn,"Philippines earn — AEP required for local hire, resident-visa exemption track",philippines,14,https://thonexpat.com/philippines/earn
+dest_id_tax,/indonesia/tax,"Indonesia tax residency — 183 days, intent to reside, worldwide (with a 4-year expert carve-out)",indonesia,20,https://thonexpat.com/indonesia/tax
+dest_id_stay,/indonesia/visa,"Indonesia stay — Second Home / Golden Visa tracks, not work authority",indonesia,22,https://thonexpat.com/indonesia/visa
+dest_id_earn,/indonesia/earn,"Indonesia earn — RPTKA first, Second Home is not work",indonesia,25,https://thonexpat.com/indonesia/earn
+us_id_tax,/united-states-to-indonesia/tax,"US–Indonesia tax: treaty since 1990, Art 28 saving clause keeps US tax alive",indonesia,17,https://thonexpat.com/united-states-to-indonesia/tax
+au_ph_tax,/australia-to-philippines/tax,"Australia–Philippines tax: DTA in force (effective 1980-01-01), alien source-only hinge, home-side traps, Art 4 tie-breaker filed",philippines,16,https://thonexpat.com/australia-to-philippines/tax
+au_id_tax,/australia-to-indonesia/tax,"Australia–Indonesia tax: DTA in force (effective 1993-07-01), worldwide-income hinge, home-side traps, Art 4 tie-breaker filed",indonesia,17,https://thonexpat.com/australia-to-indonesia/tax
+ca_ph_tax,/canada-to-philippines/tax,"Canada–Philippines tax: DTA in force (effective 1977-01-01), alien source-only hinge, home-side traps, Art 4 tie-breaker filed",philippines,15,https://thonexpat.com/canada-to-philippines/tax
+ca_id_tax,/canada-to-indonesia/tax,"Canada–Indonesia tax: DTA in force (effective 1999-01-01), worldwide-income hinge, home-side traps, Art 4 tie-breaker filed",indonesia,16,https://thonexpat.com/canada-to-indonesia/tax
+cn_ph_tax,/china-to-philippines/tax,"China–Philippines tax: DTA in force (effective 2002-01-01), alien source-only hinge, home-side traps, Art 4 tie-breaker filed",philippines,16,https://thonexpat.com/china-to-philippines/tax
+cn_id_tax,/china-to-indonesia/tax,"China–Indonesia tax: DTA in force (effective 2004-01-01), worldwide-income hinge, home-side traps, Art 4 tie-breaker filed",indonesia,15,https://thonexpat.com/china-to-indonesia/tax
+jp_ph_tax,/japan-to-philippines/tax,"Japan–Philippines tax: DTA in force (effective 1981-01-01), alien source-only hinge, home-side traps, Art 4 tie-breaker filed",philippines,18,https://thonexpat.com/japan-to-philippines/tax
+jp_id_tax,/japan-to-indonesia/tax,"Japan–Indonesia tax: DTA in force (effective 1983-01-01), worldwide-income hinge, home-side traps, Art 4 tie-breaker filed",indonesia,16,https://thonexpat.com/japan-to-indonesia/tax
+kr_ph_tax,/south-korea-to-philippines/tax,"South Korea–Philippines tax: DTA in force (effective 1987-01-01), alien source-only hinge, home-side traps, Art 4 tie-breaker filed",philippines,17,https://thonexpat.com/south-korea-to-philippines/tax
+kr_id_tax,/south-korea-to-indonesia/tax,"South Korea–Indonesia tax: DTA in force (effective 1990-01-01), worldwide-income hinge, home-side traps, Art 4 tie-breaker filed",indonesia,17,https://thonexpat.com/south-korea-to-indonesia/tax
+sg_ph_tax,/singapore-to-philippines/tax,"Singapore–Philippines tax: DTA in force (effective 1997-01-01), alien source-only hinge, home-side traps, Art 4 tie-breaker filed",philippines,18,https://thonexpat.com/singapore-to-philippines/tax
+sg_id_tax,/singapore-to-indonesia/tax,"Singapore–Indonesia tax: DTA in force (effective 2022-01-01), worldwide-income hinge, home-side traps, Art 4 tie-breaker filed",indonesia,16,https://thonexpat.com/singapore-to-indonesia/tax
+uk_ph_tax,/united-kingdom-to-philippines/tax,"United Kingdom–Philippines tax: DTA in force (effective 1979-01-01), alien source-only hinge, home-side traps, Art 4 tie-breaker filed",philippines,17,https://thonexpat.com/united-kingdom-to-philippines/tax
+uk_id_tax,/united-kingdom-to-indonesia/tax,"United Kingdom–Indonesia tax: DTA in force (effective 1995-01-01), worldwide-income hinge, home-side traps, Art 4 tie-breaker filed",indonesia,16,https://thonexpat.com/united-kingdom-to-indonesia/tax
+dest_my_tax,/malaysia/tax,"Malaysia tax residency — 182 days, received-in-MY foreign income, FSI exemption to 2026",malaysia,15,https://thonexpat.com/malaysia/tax
+dest_my_stay,/malaysia/visa,"Malaysia stay — federal MM2H (incl. SEZ/SFZ), Sabah & Sarawak state programmes, DE Rantau (+ Sarawak)",malaysia,64,https://thonexpat.com/malaysia/visa
+dest_my_earn,/malaysia/earn,"Earn in Malaysia — Employment Pass, Professional Visit Pass and Residence Pass-Talent",malaysia,53,https://thonexpat.com/malaysia/earn
+us_my_tax,/united-states-to-malaysia/tax,"US–Malaysia tax: no treaty at all — the US return, FBAR and Form 8938 stay",malaysia,9,https://thonexpat.com/united-states-to-malaysia/tax
+au_my_tax,/australia-to-malaysia/tax,"Australia–Malaysia tax: DTA ATS 15 (MLI-modified), pensions Art 17, Super, CGT I1",malaysia,18,https://thonexpat.com/australia-to-malaysia/tax
+uk_my_tax,/united-kingdom-to-malaysia/tax,"UK–Malaysia tax: DTA SI 1997/2987, Art 4 cascade, pensions Art 19, UK-side traps",malaysia,13,https://thonexpat.com/united-kingdom-to-malaysia/tax
+sg_my_tax,/singapore-to-malaysia/tax,"Singapore–Malaysia tax: DTA 2004/2006, MLI from 2021, Art 4 cascade, IR21/CPF stay",malaysia,14,https://thonexpat.com/singapore-to-malaysia/tax
+ca_my_tax,/canada-to-malaysia/tax,"Canada–Malaysia tax: DTA 1976/1980, Art IV cascade, shared pension taxing rights, departure tax",malaysia,12,https://thonexpat.com/canada-to-malaysia/tax
+jp_my_tax,/japan-to-malaysia/tax,"Japan–Malaysia tax: DTA 1999, MLI-modified, Art 4 cascade, exit tax / nenkin stay",malaysia,13,https://thonexpat.com/japan-to-malaysia/tax
+kr_my_tax,/south-korea-to-malaysia/tax,"Korea–Malaysia tax: DTA 1982/1983, Art 4 cascade, pensions Art 18, exit tax / NPS stay",malaysia,13,https://thonexpat.com/south-korea-to-malaysia/tax
+cn_my_tax,/china-to-malaysia/tax,"China–Malaysia tax: DTA 1985/1986, Art 4 cascade, pensions Art 18, teachers ≤3yr, six-year rule stays",malaysia,13,https://thonexpat.com/china-to-malaysia/tax
+dest_pt_tax,/portugal/tax,"Portugal tax residency — CIRS Art. 16, NHR closed, IFICI 20%, Art. 68 brackets 12.5–48%",portugal,30,https://thonexpat.com/portugal/tax
+dest_pt_stay,/portugal/visa,Portugal stay — AIMA permit after MNE visa; subsistence 100% of the €920 minimum wage; ARI fund route €500k,portugal,13,https://thonexpat.com/portugal/visa
+dest_pt_earn,/portugal/earn,"Portugal earn — subordinate work needs a contract-backed visa; the no-visa route was revoked 4 Jun 2024; highly-qualified floor ~€2,157/month",portugal,24,https://thonexpat.com/portugal/earn
+au_pt_tax,/australia-to-portugal/tax,Australia–Portugal tax: treaty signed 2023 but not yet in force — relief runs on the FITO,portugal,6,https://thonexpat.com/australia-to-portugal/tax
+sg_pt_tax,/singapore-to-portugal/tax,"Singapore–Portugal tax: DTA in force since 2001, full Article 4 cascade, IR21/CPF stay",portugal,5,https://thonexpat.com/singapore-to-portugal/tax
+kr_pt_tax,/south-korea-to-portugal/tax,"Korea–Portugal tax: DTA in force since 1997, full Article 4 cascade, exit tax / NPS stay",portugal,5,https://thonexpat.com/south-korea-to-portugal/tax
+cn_pt_tax,/china-to-portugal/tax,"China–Portugal tax: DTA in force since 2000, full Article 4 cascade, six-year rule stays",portugal,5,https://thonexpat.com/china-to-portugal/tax
+jp_pt_tax,/japan-to-portugal/tax,"Japan–Portugal tax: modern 2011 DTA in force 2013, full Article 4 cascade, exit tax / nenkin stay",portugal,5,https://thonexpat.com/japan-to-portugal/tax
+uk_pt_tax,/united-kingdom-to-portugal/tax,UK–Portugal tax: brand-new 2025 DTC replaced the 1968 treaty — in force 29 Dec 2025,portugal,12,https://thonexpat.com/united-kingdom-to-portugal/tax
+ca_pt_tax,/canada-to-portugal/tax,"Canada–Portugal tax: DTA in force since 2001, full Article 4 cascade, departure tax stays",portugal,5,https://thonexpat.com/canada-to-portugal/tax
+us_pt_tax,/united-states-to-portugal/tax,"US–Portugal tax: a treaty with a saving clause — the US return, FBAR and Form 8938 stay",portugal,16,https://thonexpat.com/united-states-to-portugal/tax

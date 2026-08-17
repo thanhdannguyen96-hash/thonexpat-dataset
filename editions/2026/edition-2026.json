@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "kind": "thonexpat-corpus-edition",
+  "year": 2026,
+  "version": "0.16.19",
+  "verified": "2026-08",
+  "frozen": "2026-08-17",
+  "site": "https://thonexpat.com",
+  "pair": "VN + TH + PH + ID + MY + PT live",
+  "note": "Portugal dest #6 live. Added CIRS Art. 68 general IRS brackets for 2026 (Lei 73-A/2025): nine escalões, 12.5%–48% on rendimento coletável — separate from IFICI 20%. Primary: AT irs68 + OE 2026.",
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0 International",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "summary": "Use it anywhere, including commercially. The only condition is that you credit ThonExpat and link back."
+  },
+  "counts": {
+    "destinations": 6,
+    "pages": 82,
+    "facts": 1540,
+    "facts_with_url": 1450,
+    "sources": 67,
+    "fresh": 1540,
+    "verifying": 0,
+    "unverified": 0,
+    "changelog_entries": 10
+  },
+  "destinations": [
+    "vietnam",
+    "thailand",
+    "philippines",
+    "indonesia",
+    "malaysia",
+    "portugal"
+  ],
+  "slaMonths": {
+    "high": 3,
+    "med": 6,
+    "low": 24
+  },
+  "method": "https://thonexpat.com/method",
+  "sources_page": "https://thonexpat.com/sources",
+  "changelog": [
+    {
+      "id": "tt-87-2026-btc",
+      "law": "TT 87/2026/TT-BTC",
+      "issued": "2026-06-30",
+      "effective": "2026-07-01",
+      "title": "PIT administration detail — Circular 87/2026 takes over from Circular 111/2013",
+      "note": "Bộ Tài chính circular detailing the new PIT law and NĐ 253/2026. Effective 1 July 2026 (Điều 6.1). It supersedes the guidance retirees and remote workers used to quote from Circular 111/2013, so any 0% foreign-pension claim resting on the old circular is withdrawn until the new text says so in writing.",
+      "page": "/vietnam/tax",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/87-btc.signed.pdf"
+    },
+    {
+      "id": "nd-253-2026",
+      "law": "NĐ 253/2026/NĐ-CP",
+      "issued": "2026-06-30",
+      "effective": "2026-07-01",
+      "title": "PIT implementing decree — exempt-income list restated",
+      "note": "Decree detailing the Personal Income Tax Law. Issued 30 June 2026, effective 1 July 2026. The exempt-income list is read verbatim; cells with no verbatim wording are left null rather than filled from a summary site.",
+      "page": "/vietnam/tax",
+      "source": "https://vanban.chinhphu.vn/"
+    },
+    {
+      "id": "luat-109-2025-tncn",
+      "law": "Luật 109/2025/QH15",
+      "issued": "2025-12-10",
+      "effective": "2026-07-01",
+      "title": "New Personal Income Tax Law replaces the old regime",
+      "note": "Passed by the XV National Assembly on 10 December 2025, effective 1 July 2026, gazetted 22 January 2026. Resident worldwide income and non-resident Vietnam-source rules on the tax pages now cite this law, not the repealed instruments.",
+      "page": "/vietnam/tax",
+      "source": "https://vanban.chinhphu.vn/"
+    },
+    {
+      "id": "luat-118-2025-nhapcanh",
+      "law": "Luật 118/2025/QH15",
+      "issued": "2025-06-24",
+      "effective": "2026-07-01",
+      "title": "Immigration Law consolidation — entry, exit, residence",
+      "note": "Amends and consolidates the 2014 immigration law (VBHN 62/VBHN-VPQH). Effective 1 July 2026. The visa-symbol and TRC layers are re-anchored to the consolidated text — entry symbol still is not a work right, and a symbol is not a TRC.",
+      "page": "/vietnam/visa",
+      "source": "https://vanban.chinhphu.vn/"
+    },
+    {
+      "id": "tt-28-2026-btc-xnc",
+      "law": "TT 28/2026/TT-BTC",
+      "issued": "2026-03-27",
+      "effective": "2026-04-01",
+      "title": "Immigration fees — visa, TRC and PR fee schedule refreshed",
+      "note": "Issued 27 March 2026, effective 1 April 2026 (Điều 7), replacing Circular 25/2021. A later Circular 81/2026 touches only the ABTC card for Vietnamese businesspeople (Mục I) — it does not move the visa / TRC / PR fees in Mục II.",
+      "page": "/vietnam/visa",
+      "source": "https://vanban.chinhphu.vn/"
+    },
+    {
+      "id": "nd-68-2026-hkd",
+      "law": "NĐ 68/2026/NĐ-CP",
+      "issued": "2026-03-05",
+      "effective": "2026-03-05",
+      "title": "Household-business tax — the 500 million VND line now lives here",
+      "note": "Signed and effective 5 March 2026. Điều 3.1 and Điều 4.1: a resident individual in business with annual revenue at or below 500 million VND is outside VAT and pays no PIT. This is a tax threshold for residents, not a registration right — foreigners still cannot register a hộ kinh doanh (NĐ 168/2025 Điều 82).",
+      "page": "/vietnam/earn/own-business",
+      "source": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/68-ndcp.signed.pdf"
+    },
+    {
+      "id": "nd-327-2025-vifc",
+      "law": "NĐ 327/2025/NĐ-CP",
+      "issued": "2025-12-18",
+      "effective": "2026-01-17",
+      "title": "VIFC residence — UĐ1 / UĐ2 for the international financial centre",
+      "note": "Immigration policy for foreigners at the Vietnam International Financial Center. Effective 17 January 2026. Important investors, experts, managers and high-skilled staff meeting Điều 3 may get a UĐ1 visa or TRC up to ten years (Điều 4.1); spouse and children under 18 get UĐ2 (Điều 4.2). PR review after three continuous years in the VIFC (Điều 5).",
+      "page": "/vietnam/earn/finance",
+      "source": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-327-2025-nd-cp-46868.htm"
+    },
+    {
+      "id": "nd-325-2025-vifc",
+      "law": "NĐ 325/2025/NĐ-CP",
+      "issued": "2025-12-18",
+      "effective": "2025-12-18",
+      "title": "VIFC labour — no foreign-worker ratio cap, three-day clock",
+      "note": "Labour rules inside the Vietnam International Financial Center (built on Resolution 222/2025/QH15). Điều 3.2: employers may hire foreign workers with no ratio cap. The VIFC operating body in HCMC and Đà Nẵng issues and revokes work permits and exemption confirmations (Điều 4); exemption confirmation up to three working days (Điều 6.1) and up to ten years (Điều 7).",
+      "page": "/vietnam/earn/finance",
+      "source": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/12/46867/60422-1-20251745-1746325-2025-nd-cp.pdf"
+    },
+    {
+      "id": "nd-219-2025-gpld",
+      "law": "NĐ 219/2025/NĐ-CP",
+      "issued": "2025-08-07",
+      "effective": "2025-08-07",
+      "title": "Work-permit decree — the current foreign-labour rulebook",
+      "note": "Signed and effective the same day, 7 August 2025 (Điều 35.1), implementing Labour Code 45/2019 Điều 157 and Điều 154. This is the decree behind the work-permit exemption limbs, expert / priority-field paths, and the owner/board capital lines on the earn and work-permit pages.",
+      "page": "/vietnam/work-permit",
+      "source": "https://vanban.chinhphu.vn/"
+    },
+    {
+      "id": "nd-168-2025-hkd-citizen",
+      "law": "NĐ 168/2025/NĐ-CP",
+      "issued": "2025-01-01",
+      "effective": null,
+      "title": "Household business is citizens-only — the hộ dead end for foreigners",
+      "note": "Điều 82: only Vietnamese citizens (or household members) with full civil capacity may establish a household business. This is why the own-business page routes foreigners to the enterprise / investment door, not to a hộ kinh doanh. Full PDF eye-read still pending; the Điều 82 wording is confirmed against the decree text — marked as such.",
+      "page": "/vietnam/earn/own-business",
+      "source": "https://vanban.chinhphu.vn/"
+    }
+  ],
+  "integrity": {
+    "alg": "sha256",
+    "over": "edition-json-without-integrity",
+    "sha256": "c39f70a4f9cb4f747e40c3301b841bce9b781ebe33e27d464ab778fb2396b43b"
+  }
+}
